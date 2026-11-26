@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+venv/
+.venv/
+data/
+outputs/
+predictions/
+*.pth
+*.sif
