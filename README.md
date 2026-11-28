@@ -32,7 +32,7 @@ pip install -r requirements.txt
 
 ## Data
 
-The experiments use the public **WoundsDB** multimodal chronic wound database (<https://chronicwounddatabase.eu/>, Krecichwost et al., *CMIG* 2021). We use the 79 scenes from 46 patients that have co-registered RGB and IR images. They are listed in [`splits/folds.csv`](splits/folds.csv) together with their fold.
+The experiments use the publicly available multimodal chronic wound database **WoundsDB** (https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/6A1HAG, Krecichwost et al., *CMIG* 2021). We use the 79 scenes from 46 patients that have co-registered RGB and IR images. They are listed in [`splits/folds.csv`](splits/folds.csv) together with their fold.
 
 ![Example scene: RGB photo, IR image and wound mask](assets/dataset_example.png)
 *A WoundsDB scene: RGB photo, co-registered IR image (shown in viridis) and wound mask.*
